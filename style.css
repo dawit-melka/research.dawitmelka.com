@@ -94,6 +94,8 @@ figcaption { font-size: 0.86rem; color: var(--text-2); margin-top: 8px; }
 .timeline > li { display: grid; grid-template-columns: 150px 1fr; gap: 18px; padding: 14px 0; border-bottom: 1px dashed var(--line); }
 .timeline > li:last-child { border-bottom: 0; }
 .when { color: var(--text-2); font-size: 0.92rem; padding-top: 1px; }
+.prev, .prev-role { color: var(--text-2); font-size: 0.86rem; }
+.prev-role { margin: 0 0 6px; }
 .where { font-weight: 400; color: var(--text-2); font-size: 0.92rem; }
 .timeline ul { margin: 6px 0 4px; padding-left: 20px; }
 .timeline ul li { margin-bottom: 4px; }
