@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Dawit Melka · CV</title>
+<style>
+@page { size: A4; margin: 13mm 15mm; }
+body { font: 9.8pt/1.38 "Helvetica Neue", Arial, sans-serif; color: #1d1f22; margin: 0; }
+h1 { font: 600 20pt/1.1 Georgia, serif; margin: 0; } .sub { color:#555; margin: 3px 0 2px; }
+.contact { font-size: 9pt; color: #333; } .contact a { color:#1f6f8b; text-decoration:none; }
+h2 { font: 600 11.5pt Georgia, serif; color:#1f6f8b; border-bottom: 1px solid #cfd8dc; padding-bottom: 2px; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .04em; }
+.row { display:flex; justify-content:space-between; gap: 12px; } .row b { font-weight: 600; } .d { color:#555; white-space:nowrap; font-size: 9.2pt; }
+.org { font-style: italic; color:#333; } ul { margin: 2px 0 7px 16px; padding: 0; } li { margin: 1px 0; }
+.item { margin-bottom: 6px; break-inside: avoid; } a { color:#1f6f8b; }
+.skills td { padding: 1px 10px 1px 0; vertical-align: top; } .skills td:first-child { font-weight:600; white-space:nowrap; }
+</style></head><body>
+<h1>Dawit Badeg Melka</h1>
+<div class="sub">Software Engineer · biomedical knowledge graphs, single-cell data, biological age</div>
+<div class="contact">Dubai, UAE · <a href="mailto:davebadeg@gmail.com">davebadeg@gmail.com</a> · <a href="https://research.dawitmelka.com">research.dawitmelka.com</a> · <a href="https://github.com/dawit-melka">github.com/dawit-melka</a> · <a href="https://www.linkedin.com/in/dawit-melka/">linkedin.com/in/dawit-melka</a></div>
+
+<h2>Research</h2>
+<div class="item"><div class="row"><b>Age or dataset? Collection-held-out evaluation of donor-age signal in single-cell atlas embeddings</b><span class="d">Dec 2026</span></div>
+<div class="org">Technical report (not peer-reviewed), sole author · code &amp; archive: <a href="https://doi.org/10.5281/zenodo.25371668">doi:10.5281/zenodo.25371668</a></div>
+<ul><li>Pre-registered evaluation of CELLxGENE Census embeddings (scVI, TranscriptFormer, Geneformer) vs pseudobulk for donor-age prediction across 2,426 donor samples from 23 collections (blood, brain, lung).</li>
+<li>Showed that a study-mean baseline matches 83% of scVI's R² in blood under donor cross-validation, while within-study age signal survives whole-study hold-out (ρ 0.4–0.6).</li></ul></div>
+
+<h2>Professional experience</h2>
+<div class="item"><div class="row"><b>Software Engineer (full-time)</b><span class="d">Aug 2023 – present</span></div>
+<div class="org">iCog Labs, Dubai, UAE · building the biomedical AI platform of Rejuve.bio (SingularityNET ecosystem)</div>
+<ul><li>Knowledge-graph construction for biomedical data (BioCypher): data adapters (e.g. dbSNP, dbVar, Bgee, EnhancerAtlas, CATLAS), per-source dataset versioning and provenance, parallel builds.</li>
+<li>Designed and deployed an LLM-based assistant combining the knowledge graph with unstructured data.</li>
+<li>Built a pipeline that extracts logical statements from biomedical papers into MeTTa; data preprocessing, feature engineering and model training for symbolic-AI systems.</li></ul></div>
+<div class="item"><div class="row"><b>Mobile Developer (part-time)</b><span class="d">Sep 2023 – Apr 2024</span></div>
+<div class="org">Africa to Silicon Valley (A2SV), Addis Ababa, Ethiopia</div>
+<ul><li>Developed and maintained a ride-hailing app in Flutter, including notifications and payment integration.</li></ul></div>
+<div class="item"><div class="row"><b>Research Assistant (internship, competitive scholarship)</b><span class="d">May – Jul 2022</span></div>
+<div class="org">University of Michigan, Ann Arbor, USA</div>
+<ul><li>Profiled and optimized a ctDNA cancer-detection pipeline; parallel computing and dynamic programming reduced processing time by 33%.</li>
+<li>Presented progress in regular meetings with an interdisciplinary research team.</li></ul></div>
+
+<h2>Selected projects</h2>
+<div class="item"><div class="row"><b>Savannah Career Compass</b> <span class="d">Mar – Apr 2023</span></div>
+<ul><li>1st place, A2SV Hackathon 2023 ($1,000); led a 4-member team building a career platform with an AI assistant for African university students (.NET, Next.js).</li></ul></div>
+<div class="item"><div class="row"><b>Hospital Management Information System (bachelor's thesis)</b> <span class="d">Sep 2022 – Jun 2023</span></div>
+<ul><li>Led a 5-member team building a full-stack hospital information system (Django): patient records, scheduling, billing, role-based access, encryption.</li></ul></div>
+
+<h2>Education</h2>
+<div class="item"><div class="row"><b>BSc Biomedical Engineering · CGPA 3.80</b><span class="d">Sep 2018 – Jul 2023</span></div><div class="org">Addis Ababa University, Ethiopia</div></div>
+<div class="item"><div class="row"><b>Software Engineering programme</b><span class="d">Oct 2022 – Oct 2023</span></div><div class="org">Africa to Silicon Valley (A2SV), backed by Google · 1,000+ algorithm problems solved</div></div>
+
+<h2>Skills</h2>
+<table class="skills"><tr><td>Programming</td><td>Python, JavaScript/TypeScript, Java, Dart, C++, Rust, Go</td></tr>
+<tr><td>Data &amp; ML</td><td>Single-cell analysis (CELLxGENE Census, scVI, Geneformer), statistics and meta-analysis, LLMs, knowledge graphs, TensorFlow</td></tr>
+<tr><td>Systems</td><td>Docker, Neo4j, Node.js, CI (pytest, SonarQube), LaTeX</td></tr></table>
+</body></html>
