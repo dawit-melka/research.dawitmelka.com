@@ -549,7 +549,7 @@ figcaption {
 
 /* ---------- Additions ---------- */
 .theme-toggle {
-  display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; margin-bottom: 4px;
   padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 999px;
   background: var(--surface); color: var(--text-2); font: inherit; font-size: .82rem; cursor: pointer;
 }
@@ -609,3 +609,20 @@ figcaption {
 }
 
 .sm-only { display: none; }
+
+/* Review round: actions, MAE table, directions, collaboration line */
+.lead-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: -8px 0 26px; }
+.lead-actions .pill { font-size: .88rem; padding: 7px 16px; }
+.mae { width: 100%; border-collapse: collapse; margin: 4px 0 20px; font-size: .92rem; font-variant-numeric: tabular-nums; }
+.mae caption { caption-side: top; text-align: left; color: var(--text-3); font-size: .82rem; margin-bottom: 8px; }
+.mae th, .mae td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: right; }
+.mae thead th { color: var(--text-2); font-weight: 600; font-size: .8rem; }
+.mae th[scope="row"], .mae thead th:first-child { text-align: left; font-weight: 600; color: var(--text); }
+.mae td:last-child { color: var(--accent); font-weight: 600; }
+.directions { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.directions li { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 12px; padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.dir-no { font: 600 1.15rem/1.3 var(--serif); color: var(--accent); }
+.directions h3 { font-size: 1rem; margin: 0 0 4px; }
+.directions p { margin: 0; color: var(--text-2); font-size: .93rem; }
+.collab { color: var(--text-2); margin: 0 0 10px; }
+@media (max-width: 620px) { .mae { font-size: .85rem; } .mae th, .mae td { padding: 7px 6px; } }
