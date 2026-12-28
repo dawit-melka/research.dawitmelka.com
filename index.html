@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2026-12-28c">
+  <link rel="stylesheet" href="style.css?v=2026-12-28d">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -50,13 +50,22 @@
         <img class="photo" src="assets/photo.jpg" alt="Portrait of Dawit Melka" width="400" height="400">
         <div class="profile-id">
           <h1>Dawit Melka</h1>
-          <p class="identity">Biomedical engineer &amp; software engineer</p>
+          <p class="identity">Biomedical engineer &amp; AI researcher</p>
         </div>
         <div class="profile-role">
           <p class="role-title">Tech Lead, <a href="https://rejuve.bio">Rejuve.bio</a> team</p>
           <p class="role-org"><a href="https://icog-labs.com">iCog Labs</a> · since 2024</p>
           <p class="role-loc"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Dubai, UAE</p>
         </div>
+        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Theme</span></button>
+        <nav class="toc" aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#directions">Directions</a>
+          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
+          <a href="#projects">Projects</a>
+        </nav>
         <ul class="profile-links" aria-label="Contact and profiles">
           <li><a href="mailto:davebadeg@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Email</span></a></li>
           <li><a href="https://github.com/dawit-melka" rel="me"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
@@ -65,14 +74,6 @@
           <li><a href="https://huggingface.co/DawitMelka" rel="me"><svg class="i" aria-hidden="true"><use href="#i-hf"/></svg><span><span class="sm-only" aria-hidden="true">HF</span><span class="hide-sm">Hugging Face</span></span></a></li>
           <li><a href="cv.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span>CV<span class="hide-sm"> (PDF)</span></span></a></li>
         </ul>
-        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Theme</span></button>
-        <nav class="toc" aria-label="Sections">
-          <a href="#about">About</a>
-          <a href="#research">Research</a>
-          <a href="#experience">Experience</a>
-          <a href="#education">Education</a>
-          <a href="#projects">Projects</a>
-        </nav>
       </div>
     </header>
 
@@ -80,26 +81,27 @@
 
       <section id="about" class="intro" aria-labelledby="about-h">
         <h2 id="about-h" class="sr-only">About</h2>
-        <p class="lead">I lead the iCog Labs team building Rejuve.bio's biomedical AI platform, and I study whether <em>biological-age models generalize across cohorts</em>.</p>
+        <p class="lead">I build biomedical AI infrastructure for longevity research, and I study whether the <em>age signals that models learn hold up across independent studies</em>.</p>
+        <p class="lead-actions"><a class="pill pill-primary" href="#research">View research</a> <a class="pill" href="cv.pdf">CV (PDF)</a></p>
 
         <div class="focus">
           <div class="focus-card">
-            <p class="focus-label">Leading</p>
-            <p class="focus-num">Tech Lead <span>Rejuve.bio team · since 2024</span></p>
+            <p class="focus-label">Finding</p>
+            <p class="focus-num">11.5 → 20.7 <span>years: age-prediction error when whole studies are held out (scVI, blood)</span></p>
           </div>
           <div class="focus-card">
             <p class="focus-label">Building</p>
             <p class="focus-num">30+ <span>data adapters in one biomedical knowledge graph</span></p>
           </div>
           <div class="focus-card">
-            <p class="focus-label">Researching</p>
-            <p class="focus-num">2,426 <span>donors · 23 single-cell collections</span></p>
+            <p class="focus-label">Data</p>
+            <p class="focus-num">2,426 <span>donors from 23 single-cell studies</span></p>
           </div>
         </div>
 
         <div class="bio">
-          <p>I joined <a href="https://icog-labs.com">iCog Labs</a> as a software engineer in 2023 and have led the <a href="https://rejuve.bio">Rejuve.bio</a> team since 2024. We turn heterogeneous biological databases into one queryable knowledge graph, with an LLM assistant on top.</p>
-          <p>That work led to my research question: is the donor-age signal in single-cell atlases biology, or study identity? I trained in biomedical engineering at Addis Ababa University and did research at the University of Michigan.</p>
+          <p>I'm a biomedical engineer working at the intersection of computational biology, machine learning and aging. At <a href="https://icog-labs.com">iCog Labs</a> I lead the team building biomedical knowledge graphs and AI systems for <a href="https://rejuve.bio">Rejuve.bio</a>'s longevity research.</p>
+          <p>My research asks how reliably machine-learning models capture biological signal across independent studies. My broader interest is biological aging; my current work tests a prerequisite for trustworthy aging clocks: whether age signals generalize across cohorts.</p>
         </div>
 
         <div class="interests">
@@ -116,7 +118,7 @@
 
       <section id="research" aria-labelledby="research-h">
         <h2 id="research-h">Research</h2>
-        <p class="question">Is the donor-age signal in single-cell atlases <em>biology, or study identity?</em></p>
+        <p class="question">What happens when an age model meets a study it has <em>never seen?</em></p>
 
         <article class="pub" aria-labelledby="pub-title">
           <div class="pub-head">
@@ -136,7 +138,7 @@
           <div class="pub-body">
             <div class="abstract-grid">
             <div>
-            <p>Each study in a single-cell atlas has its own age range, so donor age is confounded with study identity. I compared Census-hosted embeddings with pseudobulk expression under increasingly strict splits, up to holding out whole studies, following an analysis plan fixed before fitting models on age labels.</p>
+            <p>Each study in a single-cell atlas has its own age range, so donors' chronological age is confounded with study identity. I compared Census-hosted embeddings with pseudobulk expression under increasingly strict splits, up to holding out whole studies, following an analysis plan fixed before fitting models on age labels.</p>
             </div>
             <aside class="glance" aria-label="At a glance">
               <h4 class="label">At a glance</h4>
@@ -149,26 +151,45 @@
             </div>
 
             <h4 class="label">Key findings</h4>
+            <table class="mae">
+              <caption>Mean absolute error of chronological-age prediction in blood (years; lower is better)</caption>
+              <thead><tr><th scope="col">Model</th><th scope="col">Donors held out</th><th scope="col">Whole studies held out</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">scVI</th><td>11.5</td><td>20.7</td></tr>
+                <tr><th scope="row">TF-Sapiens</th><td>10.8</td><td>22.0</td></tr>
+                <tr><th scope="row">TF-Exemplar</th><td>11.4</td><td>22.5</td></tr>
+                <tr><th scope="row">Pseudobulk</th><td>9.2</td><td>19.8</td></tr>
+              </tbody>
+            </table>
             <ul class="findings">
-              <li><span class="num">83%</span><span>of scVI's R² in blood is matched by a baseline that only predicts each study's mean age.</span></li>
-              <li><span class="num">ρ 0.37–0.59</span><span>within-study age signal survives whole-study hold-out for scVI, TranscriptFormer and pseudobulk (q = 0.011).</span></li>
+              <li><span class="num">≈2×</span><span>error for every model when whole studies are held out. A baseline that only knows each study's mean age already reaches 83% of scVI's R² under donor hold-out.</span></li>
+              <li><span class="num">ρ 0.37–0.59</span><span>yet within each held-out study, age ranking survives for scVI, TranscriptFormer and pseudobulk (blood and brain; q = 0.011).</span></li>
               <li><span class="num num-sm">No embedding beat pseudobulk</span><span>in the primary analysis; differences were mostly small, and TranscriptFormer did better in one post hoc small-data test.</span></li>
             </ul>
 
             <figure id="fig-primary">
               <a href="assets/fig-primary-desktop.png" class="zoom">
                 <picture>
-                  <source media="(max-width: 620px)" srcset="assets/fig-primary-mobile.png" width="864" height="1368">
-                  <img src="assets/fig-primary-desktop.png" alt="Dot plot of age correlation within held-out studies. Blood: scVI 0.37, TF-Sapiens 0.43, TF-Exemplar 0.42, HVG pseudobulk 0.48, cell-type composition 0.01, technical covariates 0.03. Brain: scVI 0.52, TF-Sapiens 0.51, TF-Exemplar 0.48, HVG pseudobulk 0.59, composition −0.04, technical 0.11." loading="lazy" width="1728" height="648">
+                  <source media="(max-width: 620px)" srcset="assets/fig-primary-mobile.png" width="850" height="1428">
+                  <img src="assets/fig-primary-desktop.png" alt="Dot plot of age correlation within held-out studies. Blood: scVI 0.37, TF-Sapiens 0.43, TF-Exemplar 0.42, HVG pseudobulk 0.48, cell-type composition 0.01, technical covariates 0.03. Brain: scVI 0.52, TF-Sapiens 0.51, TF-Exemplar 0.48, HVG pseudobulk 0.59, composition −0.04, technical 0.11." loading="lazy" width="1768" height="714">
                 </picture>
                 <span class="sr-only">(opens the full-size figure)</span>
               </a>
               <figcaption><span class="fig-no">Figure 1.</span> Within-study age correlation with whole studies held out (95% intervals). <span class="key key-blue">Blue</span>: embeddings; <span class="key key-orange">orange</span>: pseudobulk; <span class="key key-green">green</span>: composition and technical covariates.</figcaption>
             </figure>
 
-            <p class="note">Self-directed, unfunded project; AI assistance is disclosed in the report.</p>
+            <p class="note"><strong>Limitations:</strong> the hosted embedding models saw the held-out studies during pre-training, and lung results are exploratory (small cohorts). Self-directed, unfunded project; AI assistance is disclosed in the report.</p>
           </div>
         </article>
+      </section>
+
+      <section id="directions" aria-labelledby="directions-h">
+        <h2 id="directions-h">Research directions</h2>
+        <ol class="directions">
+          <li><span class="dir-no">01</span><div><h3>Generalizable biological-age models</h3><p>Do aging clocks keep their predictive value across populations, tissues and experimental platforms?</p></div></li>
+          <li><span class="dir-no">02</span><div><h3>Interpretable, knowledge-grounded biomedical AI</h3><p>Combining biomedical knowledge graphs, machine learning and symbolic reasoning to explain what aging predictions rely on.</p></div></li>
+          <li><span class="dir-no">03</span><div><h3>Reliable evaluation of AI in biology</h3><p>Evaluation frameworks that separate genuine biological signal from dataset bias, leakage and memorized knowledge.</p></div></li>
+        </ol>
       </section>
 
       <section id="experience" aria-labelledby="experience-h">
@@ -214,6 +235,7 @@
             <div>
               <h3>BSc Biomedical Engineering</h3>
               <p class="org">Addis Ababa University <span class="sep" aria-hidden="true">·</span> CGPA 3.80/4.00</p>
+              <p>Thesis: <a href="https://github.com/dawit-melka/Django-HMIS-Final-Year-Project">hospital information system</a> (team lead, 5 people).</p>
             </div>
           </li>
           <li class="entry">
@@ -256,20 +278,12 @@
             <p class="repo">BisRyy/Savannah</p>
             <p>Team lead. Career platform for students in Africa. <a href="assets/a2sv-hackathon-certificate.jpg">Certificate</a></p>
           </li>
-          <li>
-            <a class="proj" href="https://github.com/dawit-melka/Django-HMIS-Final-Year-Project">
-              <span class="proj-title">Hospital management system</span>
-              <span class="proj-tag">Bachelor's thesis</span>
-              <svg class="i proj-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-            <p class="repo">dawit-melka/Django-HMIS-Final-Year-Project</p>
-            <p>Team lead (5 people). Full-stack Django system.</p>
-          </li>
         </ul>
       </section>
 
       <footer class="site-footer">
         <h2 class="label">Contact</h2>
+        <p class="collab">Open to research collaborations and graduate research opportunities in computational biology and aging.</p>
         <ul class="emails">
           <li><a href="mailto:davebadeg@gmail.com">davebadeg@gmail.com</a></li>
           <li><a href="mailto:dawit@rejuve.bio">dawit@rejuve.bio</a></li>
