@@ -299,6 +299,9 @@
       }
       function sync() { btn.setAttribute('aria-pressed', current() === 'dark' ? 'true' : 'false'); }
       sync();
+      var mq = window.matchMedia('(prefers-color-scheme: dark)');
+      if (mq.addEventListener) mq.addEventListener('change', sync);
+      else if (mq.addListener) mq.addListener(sync);
       btn.addEventListener('click', function () {
         var next = current() === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', next);
