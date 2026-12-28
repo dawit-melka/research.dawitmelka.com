@@ -428,7 +428,7 @@ figcaption {
 .entry .org { margin: 2px 0 8px; font-size: .9rem; color: var(--text-2); }
 .entry .org a { color: inherit; font-weight: 500; }
 .entry .org a:hover { color: var(--accent); }
-.sep { color: var(--line-2); margin: 0 2px; }
+.sep { color: var(--text-3); margin: 0 2px; }
 .entry p { font-size: .94rem; color: var(--text-2); }
 .entry p:last-child { margin-bottom: 0; }
 .entry ul { margin: 0; padding-left: 0; list-style: none; display: grid; gap: 6px; }
@@ -479,10 +479,8 @@ figcaption {
 .fine { margin: 0; font-size: .82rem; color: var(--text-3); }
 
 /* ---------- Dark-mode figure treatment ---------- */
-@media (prefers-color-scheme: dark) {
-  figure .zoom, .pub-thumb, .pub-thumb img { background: #f4f4f2; }
-  figure .zoom { border-color: transparent; }
-}
+:root[data-theme="dark"] figure .zoom { background: #f4f4f2; border-color: transparent; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) figure .zoom { background: #f4f4f2; border-color: transparent; } }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
@@ -550,7 +548,7 @@ figcaption {
 
 /* ---------- Additions ---------- */
 .theme-toggle {
-  display: inline-flex; align-items: center; gap: 8px; margin-top: 22px;
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 18px;
   padding: 6px 12px; border: 1px solid var(--line-2); border-radius: 999px;
   background: var(--surface); color: var(--text-2); font: inherit; font-size: .82rem; cursor: pointer;
 }
@@ -596,4 +594,15 @@ figcaption {
 @media (max-width: 620px) {
   .question { font-size: 1.15rem; }
   .theme-toggle { margin-top: 14px; grid-column: 1 / -1; justify-self: start; }
+}
+
+/* Sidebar: keep focus rings and hover backgrounds unclipped; fit on short laptop screens */
+@media (min-width: 901px) {
+  .profile-inner { padding-left: 14px; padding-right: 14px; margin-left: -14px; margin-right: -14px; }
+}
+@media (min-width: 901px) and (max-height: 900px) {
+  .profile-inner { padding-top: 40px; padding-bottom: 24px; }
+  .photo { width: 120px; height: 120px; }
+  .toc { margin-top: 18px; }
+  .theme-toggle { margin-top: 14px; }
 }

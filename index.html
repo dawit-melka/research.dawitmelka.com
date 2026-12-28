@@ -61,6 +61,7 @@
           <li><a href="https://www.linkedin.com/in/dawit-melka/"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
           <li><a href="cv.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span>CV<span class="hide-sm"> (PDF)</span></span></a></li>
         </ul>
+        <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Theme</span></button>
         <nav class="toc" aria-label="Sections">
           <a href="#about">About</a>
           <a href="#research">Research</a>
@@ -68,7 +69,6 @@
           <a href="#education">Education</a>
           <a href="#projects">Projects</a>
         </nav>
-        <button class="theme-toggle" type="button" aria-label="Switch between light and dark theme"><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Theme</span></button>
       </div>
     </header>
 
@@ -76,7 +76,7 @@
 
       <section id="about" class="intro" aria-labelledby="about-h">
         <h2 id="about-h" class="sr-only">About</h2>
-        <p class="lead">I lead the engineering of a biomedical AI platform for longevity research, and I study whether <em>biological-age models generalize across cohorts</em>.</p>
+        <p class="lead">I lead the iCog Labs team that builds the biomedical AI platform behind Rejuve.bio's longevity research, and I study whether <em>biological-age models generalize across cohorts</em>.</p>
 
         <div class="focus">
           <div class="focus-card">
@@ -86,8 +86,8 @@
           </div>
           <div class="focus-card">
             <p class="focus-label">Building</p>
-            <p class="focus-num">30+ <span>biological data sources</span></p>
-            <p>unified in one biomedical knowledge graph, with data adapters, dataset versioning, provenance tracking and an LLM assistant that answers questions over the graph.</p>
+            <p class="focus-num">30+ <span>data adapters</span></p>
+            <p>bringing biological databases into one biomedical knowledge graph, with dataset versioning, provenance tracking and an LLM assistant that answers questions over the graph.</p>
           </div>
           <div class="focus-card">
             <p class="focus-label">Researching</p>
@@ -128,7 +128,7 @@
                 <a class="pill pill-primary" href="https://github.com/dawit-melka/census-age-or-dataset/raw/main/paper/main.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Report (PDF)</a>
                 <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
                 <a class="pill" href="https://doi.org/10.5281/zenodo.25371668"><svg class="i" aria-hidden="true"><use href="#i-archive"/></svg>Zenodo</a>
-                <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset/blob/main/ANALYSIS_PLAN.md"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>Analysis plan (git-tagged)</a>
+                <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset/blob/prereg-v1/ANALYSIS_PLAN.md"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>Analysis plan (git-tagged)</a>
               </p>
             </div>
           </div>
@@ -136,7 +136,7 @@
           <div class="pub-body">
             <div class="abstract-grid">
             <div>
-            <p>Large single-cell atlases make it easy to predict donor age from thousands of donors. But each contributing study has its own age range, so age is confounded with study identity. Using the CZ CELLxGENE Census (2,426 donor samples from 23 collections in blood, brain and lung), I compared Census-hosted embeddings (scVI, TranscriptFormer, Geneformer) with pseudobulk expression and simple baselines. The comparison followed an analysis plan fixed before any model was fitted (<a href="https://github.com/dawit-melka/census-age-or-dataset/blob/main/ANALYSIS_PLAN.md">git-tagged</a>), and evaluation went up to leaving out entire studies.</p>
+            <p>Large single-cell atlases make it easy to predict donor age from thousands of donors. But each contributing study has its own age range, so age is confounded with study identity. Using the CZ CELLxGENE Census (2,426 donor samples from 23 collections in blood, brain and lung), I compared Census-hosted embeddings (scVI, TranscriptFormer, and Geneformer where available) with pseudobulk expression and simple baselines. The comparison followed an analysis plan fixed before any model was fitted on age labels (<a href="https://github.com/dawit-melka/census-age-or-dataset/blob/prereg-v1/ANALYSIS_PLAN.md">git-tagged</a>; deviations are listed in the report), and evaluation went up to leaving out entire studies.</p>
             </div>
             <aside class="glance" aria-label="At a glance">
               <h4 class="label">At a glance</h4>
@@ -144,9 +144,9 @@
                 <dt>Data</dt><dd>CZ CELLxGENE Census</dd>
                 <dt>Scale</dt><dd>2,426 donor samples · 23 collections</dd>
                 <dt>Tissues</dt><dd>Blood, brain, lung</dd>
-                <dt>Compared</dt><dd>scVI, TranscriptFormer, Geneformer vs pseudobulk and simple baselines</dd>
+                <dt>Compared</dt><dd>scVI, TranscriptFormer, Geneformer (on a subset) vs pseudobulk and simple baselines</dd>
                 <dt>Evaluation</dt><dd>Up to leaving out entire studies</dd>
-                <dt>Plan</dt><dd>Fixed before any model was fitted</dd>
+                <dt>Plan</dt><dd>Fixed before any model was fitted on age labels</dd>
               </dl>
             </aside>
             </div>
@@ -154,8 +154,8 @@
             <h4 class="label">Key findings</h4>
             <ul class="findings">
               <li><span class="num">83%</span><span>A baseline that only predicts each study's mean age matches 83% of scVI's R² in blood under ordinary donor cross-validation.</span></li>
-              <li><span class="num">ρ 0.37–0.59</span><span>Within-study age signal survives when whole studies are held out, for every embedding and pseudobulk in blood and brain (permutation q = 0.011).</span></li>
-              <li><span class="num num-sm">Pseudobulk ≥ embeddings</span><span>On this primary measure, no foundation-model embedding beat simple pseudobulk expression. In one exploratory small-data setting, TranscriptFormer did better.</span></li>
+              <li><span class="num">ρ 0.37–0.59</span><span>Within-study age signal survives when whole studies are held out, for scVI, both TranscriptFormer models and pseudobulk in blood and brain (permutation q = 0.011).</span></li>
+              <li><span class="num num-sm">No embedding beat pseudobulk</span><span>In the primary analysis, no foundation-model embedding beat simple pseudobulk expression (differences were mostly small). In a post hoc test without the two large blood cohorts, TranscriptFormer nominally did better.</span></li>
             </ul>
 
             <figure id="fig-primary">
@@ -170,7 +170,7 @@
             </figure>
 
             <p class="cite">Code and results archived on Zenodo, <a href="https://doi.org/10.5281/zenodo.25371668">doi:10.5281/zenodo.25371668</a>.</p>
-            <p class="note">Independent project. AI assistance in analysis and writing is disclosed in the report.</p>
+            <p class="note">Self-directed project; no specific funding. AI assistance in analysis and writing is disclosed in the report.</p>
           </div>
         </article>
       </section>
@@ -182,7 +182,7 @@
             <p class="when">2024 – <span class="now">present</span><span class="when-prev">Aug 2023 – 2024</span></p>
             <div>
               <h3>Tech Lead, Rejuve.bio team</h3>
-              <p class="org"><a href="https://icog-labs.com">iCog Labs</a> <span class="sep">·</span> Dubai, UAE</p>
+              <p class="org"><a href="https://icog-labs.com">iCog Labs</a> <span class="sep" aria-hidden="true">·</span> Dubai, UAE</p>
               <p class="prev-role">Previously Software Engineer (Biomedical AI), Aug 2023 – 2024.</p>
               <p>Biomedical knowledge-graph and AI infrastructure for the Rejuve.bio longevity platform.</p>
               <ul>
@@ -197,7 +197,7 @@
             <p class="when">Sep 2023 – Apr 2024</p>
             <div>
               <h3>Mobile Developer <span class="muted">(part-time)</span></h3>
-              <p class="org">Africa to Silicon Valley <span class="sep">·</span> Addis Ababa</p>
+              <p class="org">Africa to Silicon Valley <span class="sep" aria-hidden="true">·</span> Addis Ababa</p>
               <p>Built features for a ride-hailing app in Flutter, including notifications and payment integration.</p>
             </div>
           </li>
@@ -205,7 +205,7 @@
             <p class="when">May – Jul 2022</p>
             <div>
               <h3>Research Assistant</h3>
-              <p class="org">University of Michigan <span class="sep">·</span> Michigan, USA</p>
+              <p class="org">University of Michigan <span class="sep" aria-hidden="true">·</span> Ann Arbor, USA</p>
               <p>Summer research internship on a competitive scholarship. Identified computational bottlenecks in a circulating-tumour-DNA (ctDNA) cancer-detection pipeline and cut processing time by <strong>33%</strong> with parallel computing and dynamic programming.</p>
             </div>
           </li>
@@ -219,7 +219,7 @@
             <p class="when">Sep 2018 – Jul 2023</p>
             <div>
               <h3>BSc Biomedical Engineering</h3>
-              <p class="org">Addis Ababa University <span class="sep">·</span> CGPA 3.80/4.00</p>
+              <p class="org">Addis Ababa University <span class="sep" aria-hidden="true">·</span> CGPA 3.80/4.00</p>
               <p>Thesis: a hospital management information system, built by a 5-member team that I led.</p>
             </div>
           </li>
@@ -297,10 +297,13 @@
         if (t) return t;
         return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
       }
+      function sync() { btn.setAttribute('aria-pressed', current() === 'dark' ? 'true' : 'false'); }
+      sync();
       btn.addEventListener('click', function () {
         var next = current() === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', next);
         try { localStorage.setItem('theme', next); } catch (e) {}
+        sync();
       });
     })();
   </script>
