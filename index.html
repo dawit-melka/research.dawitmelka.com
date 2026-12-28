@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2026-12-28">
+  <link rel="stylesheet" href="style.css?v=2026-12-28b">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -39,6 +39,8 @@
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></symbol>
+    <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.5 10.5V17"/><path d="M8.5 7.4v.1"/><path d="M11.5 10.5V17h2.2a3.25 3.25 0 0 0 0-6.5Z"/></symbol>
+    <symbol id="i-hf" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.5 14.5a4 4 0 0 0 7 0"/><path d="M9 9.5v.5"/><path d="M15 9.5v.5"/></symbol>
   </svg>
 
   <div class="layout">
@@ -57,8 +59,10 @@
         </div>
         <ul class="profile-links" aria-label="Contact and profiles">
           <li><a href="mailto:davebadeg@gmail.com"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span>Email</span></a></li>
-          <li><a href="https://github.com/dawit-melka"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
-          <li><a href="https://www.linkedin.com/in/dawit-melka/"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+          <li><a href="https://github.com/dawit-melka" rel="me"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span></a></li>
+          <li><a href="https://www.linkedin.com/in/dawit-melka/" rel="me"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a></li>
+          <li><a href="https://orcid.org/0009-0009-4704-1102" rel="me"><svg class="i" aria-hidden="true"><use href="#i-orcid"/></svg><span>ORCID</span></a></li>
+          <li><a href="https://huggingface.co/DawitMelka" rel="me"><svg class="i" aria-hidden="true"><use href="#i-hf"/></svg><span><span class="sm-only" aria-hidden="true">HF</span><span class="hide-sm">Hugging Face</span></span></a></li>
           <li><a href="cv.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg><span>CV<span class="hide-sm"> (PDF)</span></span></a></li>
         </ul>
         <button class="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false"><svg class="i i-moon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="i i-sun" aria-hidden="true"><use href="#i-sun"/></svg><span class="theme-label">Theme</span></button>
