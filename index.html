@@ -20,7 +20,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=2026-12-28b">
+  <link rel="stylesheet" href="style.css?v=2026-12-28c">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
@@ -80,30 +80,26 @@
 
       <section id="about" class="intro" aria-labelledby="about-h">
         <h2 id="about-h" class="sr-only">About</h2>
-        <p class="lead">I lead the iCog Labs team that builds the biomedical AI platform behind Rejuve.bio's longevity research, and I study whether <em>biological-age models generalize across cohorts</em>.</p>
+        <p class="lead">I lead the iCog Labs team building Rejuve.bio's biomedical AI platform, and I study whether <em>biological-age models generalize across cohorts</em>.</p>
 
         <div class="focus">
           <div class="focus-card">
             <p class="focus-label">Leading</p>
             <p class="focus-num">Tech Lead <span>Rejuve.bio team · since 2024</span></p>
-            <p>at <a href="https://icog-labs.com">iCog Labs</a>, leading the team that builds the biomedical knowledge-graph and AI infrastructure behind the <a href="https://rejuve.bio">Rejuve.bio</a> longevity platform.</p>
           </div>
           <div class="focus-card">
             <p class="focus-label">Building</p>
-            <p class="focus-num">30+ <span>data adapters</span></p>
-            <p>bringing biological databases into one biomedical knowledge graph, with dataset versioning, provenance tracking and an LLM assistant that answers questions over the graph.</p>
+            <p class="focus-num">30+ <span>data adapters in one biomedical knowledge graph</span></p>
           </div>
           <div class="focus-card">
             <p class="focus-label">Researching</p>
-            <p class="focus-num">2,426 <span>donor samples · 23 collections</span></p>
-            <p>from the CZ CELLxGENE Census, used to test whether donor-age signal in single-cell atlas embeddings is biology or study identity, by <a href="#research">holding out entire studies</a>.</p>
+            <p class="focus-num">2,426 <span>donors · 23 single-cell collections</span></p>
           </div>
         </div>
 
         <div class="bio">
-          <p>I am Tech Lead of the <a href="https://rejuve.bio">Rejuve.bio</a> team at <a href="https://icog-labs.com">iCog Labs</a>, where we build biomedical knowledge-graph and AI infrastructure for Rejuve.bio, a longevity research company in the SingularityNET ecosystem. I joined as a software engineer in 2023 and have led the team since 2024. Our day-to-day work is turning heterogeneous biological databases into one queryable graph: writing data adapters, tracking dataset versions and provenance, and building an LLM assistant that answers questions over the graph.</p>
-          <p>That work is how aging became my research question. Looking at public single-cell atlases, I noticed that the contributing studies cover very different age ranges. That raised a question: is the donor-age signal in these atlases biology, or study identity? In my recent project, <a href="#research">Age or dataset?</a>, I tested this by holding out entire studies rather than individual cells or donors. I am interested in <strong>biological-age models that generalize across cohorts</strong>, and in evaluation methods that make that claim testable.</p>
-          <p>I trained in biomedical engineering at Addis Ababa University, worked on a cancer-genomics (ctDNA) pipeline as a research intern at the University of Michigan, and completed Africa to Silicon Valley's software engineering programme.</p>
+          <p>I joined <a href="https://icog-labs.com">iCog Labs</a> as a software engineer in 2023 and have led the <a href="https://rejuve.bio">Rejuve.bio</a> team since 2024. We turn heterogeneous biological databases into one queryable knowledge graph, with an LLM assistant on top.</p>
+          <p>That work led to my research question: is the donor-age signal in single-cell atlases biology, or study identity? I trained in biomedical engineering at Addis Ababa University and did research at the University of Michigan.</p>
         </div>
 
         <div class="interests">
@@ -132,7 +128,7 @@
                 <a class="pill pill-primary" href="https://github.com/dawit-melka/census-age-or-dataset/raw/main/paper/main.pdf"><svg class="i" aria-hidden="true"><use href="#i-file"/></svg>Report (PDF)</a>
                 <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset"><svg class="i" aria-hidden="true"><use href="#i-code"/></svg>Code</a>
                 <a class="pill" href="https://doi.org/10.5281/zenodo.25371668"><svg class="i" aria-hidden="true"><use href="#i-archive"/></svg>Zenodo</a>
-                <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset/blob/prereg-v1/ANALYSIS_PLAN.md"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>Analysis plan (git-tagged)</a>
+                <a class="pill" href="https://github.com/dawit-melka/census-age-or-dataset/blob/prereg-v1/ANALYSIS_PLAN.md"><svg class="i" aria-hidden="true"><use href="#i-git"/></svg>Analysis plan</a>
               </p>
             </div>
           </div>
@@ -140,26 +136,23 @@
           <div class="pub-body">
             <div class="abstract-grid">
             <div>
-            <p>Large single-cell atlases make it easy to predict donor age from thousands of donors. But each contributing study has its own age range, so age is confounded with study identity. Using the CZ CELLxGENE Census (2,426 donor samples from 23 collections in blood, brain and lung), I compared Census-hosted embeddings (scVI, TranscriptFormer, and Geneformer where available) with pseudobulk expression and simple baselines. The comparison followed an analysis plan fixed before any model was fitted on age labels (<a href="https://github.com/dawit-melka/census-age-or-dataset/blob/prereg-v1/ANALYSIS_PLAN.md">git-tagged</a>; deviations are listed in the report), and evaluation went up to leaving out entire studies.</p>
+            <p>Each study in a single-cell atlas has its own age range, so donor age is confounded with study identity. I compared Census-hosted embeddings with pseudobulk expression under increasingly strict splits, up to holding out whole studies, following an analysis plan fixed before fitting models on age labels.</p>
             </div>
             <aside class="glance" aria-label="At a glance">
               <h4 class="label">At a glance</h4>
               <dl>
-                <dt>Data</dt><dd>CZ CELLxGENE Census</dd>
-                <dt>Scale</dt><dd>2,426 donor samples · 23 collections</dd>
-                <dt>Tissues</dt><dd>Blood, brain, lung</dd>
-                <dt>Compared</dt><dd>scVI, TranscriptFormer, Geneformer (on a subset) vs pseudobulk and simple baselines</dd>
-                <dt>Evaluation</dt><dd>Up to leaving out entire studies</dd>
-                <dt>Plan</dt><dd>Fixed before any model was fitted on age labels</dd>
+                <dt>Data</dt><dd>CZ CELLxGENE Census: 2,426 donors, 23 collections, blood, brain and lung</dd>
+                <dt>Compared</dt><dd>scVI, TranscriptFormer, Geneformer (subset) vs pseudobulk</dd>
+                <dt>Test</dt><dd>Whole studies held out</dd>
               </dl>
             </aside>
             </div>
 
             <h4 class="label">Key findings</h4>
             <ul class="findings">
-              <li><span class="num">83%</span><span>A baseline that only predicts each study's mean age matches 83% of scVI's R² in blood under ordinary donor cross-validation.</span></li>
-              <li><span class="num">ρ 0.37–0.59</span><span>Within-study age signal survives when whole studies are held out, for scVI, both TranscriptFormer models and pseudobulk in blood and brain (permutation q = 0.011).</span></li>
-              <li><span class="num num-sm">No embedding beat pseudobulk</span><span>In the primary analysis, no foundation-model embedding beat simple pseudobulk expression (differences were mostly small). In a post hoc test without the two large blood cohorts, TranscriptFormer nominally did better.</span></li>
+              <li><span class="num">83%</span><span>of scVI's R² in blood is matched by a baseline that only predicts each study's mean age.</span></li>
+              <li><span class="num">ρ 0.37–0.59</span><span>within-study age signal survives whole-study hold-out for scVI, TranscriptFormer and pseudobulk (q = 0.011).</span></li>
+              <li><span class="num num-sm">No embedding beat pseudobulk</span><span>in the primary analysis; differences were mostly small, and TranscriptFormer did better in one post hoc small-data test.</span></li>
             </ul>
 
             <figure id="fig-primary">
@@ -170,11 +163,10 @@
                 </picture>
                 <span class="sr-only">(opens the full-size figure)</span>
               </a>
-              <figcaption><span class="fig-no">Figure 1.</span> Age correlation within each held-out study, pooled across studies (dots; lines are 95% intervals). <span class="key key-blue">Blue</span>: foundation-model embeddings; <span class="key key-orange">orange</span>: pseudobulk expression; <span class="key key-green">green</span>: cell-type composition and technical covariates only.</figcaption>
+              <figcaption><span class="fig-no">Figure 1.</span> Within-study age correlation with whole studies held out (95% intervals). <span class="key key-blue">Blue</span>: embeddings; <span class="key key-orange">orange</span>: pseudobulk; <span class="key key-green">green</span>: composition and technical covariates.</figcaption>
             </figure>
 
-            <p class="cite">Code and results archived on Zenodo, <a href="https://doi.org/10.5281/zenodo.25371668">doi:10.5281/zenodo.25371668</a>.</p>
-            <p class="note">Self-directed project; no specific funding. AI assistance in analysis and writing is disclosed in the report.</p>
+            <p class="note">Self-directed, unfunded project; AI assistance is disclosed in the report.</p>
           </div>
         </article>
       </section>
@@ -187,13 +179,11 @@
             <div>
               <h3>Tech Lead, Rejuve.bio team</h3>
               <p class="org"><a href="https://icog-labs.com">iCog Labs</a> <span class="sep" aria-hidden="true">·</span> Dubai, UAE</p>
-              <p class="prev-role">Previously Software Engineer (Biomedical AI), Aug 2023 – 2024.</p>
-              <p>Biomedical knowledge-graph and AI infrastructure for the Rejuve.bio longevity platform.</p>
+              <p class="prev-role">Previously Software Engineer (Biomedical AI).</p>
               <ul>
-                <li>Lead the team's engineering work, including code review and maintenance of the knowledge-graph pipeline.</li>
-                <li>Built data adapters, dataset versioning and provenance tracking for a <a href="https://github.com/rejuve-bio/biocypher-kg">BioCypher-based biomedical knowledge graph</a>.</li>
-                <li>Built the backend of an LLM assistant that answers questions over the knowledge graph (<a href="https://github.com/rejuve-bio/AI-Assistant">AI-Assistant</a>).</li>
-                <li>Added authentication, job notifications and an LLM-based parser that extracts logical statements from papers into MeTTa to a knowledge-graph building service (<a href="https://github.com/rejuve-bio/custom-atomspace-builder">custom-atomspace-builder</a>).</li>
+                <li>Lead engineering and code review for the knowledge-graph pipeline.</li>
+                <li>Built data adapters, dataset versioning and provenance for a <a href="https://github.com/rejuve-bio/biocypher-kg">BioCypher knowledge graph</a>.</li>
+                <li>Built an <a href="https://github.com/rejuve-bio/AI-Assistant">LLM assistant</a> over the graph and a <a href="https://github.com/rejuve-bio/custom-atomspace-builder">paper-to-MeTTa parser</a>.</li>
               </ul>
             </div>
           </li>
@@ -202,7 +192,7 @@
             <div>
               <h3>Mobile Developer <span class="muted">(part-time)</span></h3>
               <p class="org">Africa to Silicon Valley <span class="sep" aria-hidden="true">·</span> Addis Ababa</p>
-              <p>Built features for a ride-hailing app in Flutter, including notifications and payment integration.</p>
+              <p>Flutter ride-hailing app: notifications and payments.</p>
             </div>
           </li>
           <li class="entry">
@@ -210,7 +200,7 @@
             <div>
               <h3>Research Assistant</h3>
               <p class="org">University of Michigan <span class="sep" aria-hidden="true">·</span> Ann Arbor, USA</p>
-              <p>Summer research internship on a competitive scholarship, as part of the <a href="https://aura.engin.umich.edu/past-cohorts/aura-2022/aura-2022-students">AURA 2022 cohort</a> (Africa Undergraduate Research Adventure), on the <a href="https://aura.engin.umich.edu/past-cohorts/aura-2022/aura-2022-projects">liquid-biopsy ctDNA pipeline project</a>. Identified computational bottlenecks in a circulating-tumour-DNA (ctDNA) cancer-detection pipeline and cut processing time by <strong>33%</strong> with parallel computing and dynamic programming. <a href="https://youtu.be/XjpaUK39IQI">Final project presentation (video)</a>.</p>
+              <p><a href="https://aura.engin.umich.edu/past-cohorts/aura-2022/aura-2022-students">AURA 2022</a> scholarship. Cut a ctDNA cancer-detection pipeline's processing time by <strong>33%</strong>. <a href="https://aura.engin.umich.edu/past-cohorts/aura-2022/aura-2022-projects">Project</a> · <a href="https://youtu.be/XjpaUK39IQI">Presentation (video)</a></p>
             </div>
           </li>
         </ol>
@@ -220,19 +210,17 @@
         <h2 id="education-h">Education</h2>
         <ol class="entries">
           <li class="entry">
-            <p class="when">Sep 2018 – Jul 2023</p>
+            <p class="when">2018 – 2023</p>
             <div>
               <h3>BSc Biomedical Engineering</h3>
               <p class="org">Addis Ababa University <span class="sep" aria-hidden="true">·</span> CGPA 3.80/4.00</p>
-              <p>Thesis: a hospital management information system, built by a 5-member team that I led.</p>
             </div>
           </li>
           <li class="entry">
-            <p class="when">Oct 2022 – Oct 2023</p>
+            <p class="when">2022 – 2023</p>
             <div>
               <h3>Software Engineering programme</h3>
-              <p class="org">Africa to Silicon Valley (A2SV)</p>
-              <p>Intensive data-structures-and-algorithms training (1,000+ problems solved).</p>
+              <p class="org">Africa to Silicon Valley (A2SV) <span class="sep" aria-hidden="true">·</span> 1,000+ algorithm problems</p>
             </div>
           </li>
         </ol>
@@ -248,7 +236,7 @@
               <svg class="i proj-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
             <p class="repo">rejuve-bio/biocypher-kg</p>
-            <p>Adapters for dbSNP, dbVar, Bgee, EnhancerAtlas and CATLAS, per-source dataset versioning and provenance, and parallel builds.</p>
+            <p>Genomic adapters, dataset versioning and provenance.</p>
           </li>
           <li>
             <a class="proj" href="https://github.com/rejuve-bio/AI-Assistant">
@@ -257,7 +245,7 @@
               <svg class="i proj-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
             <p class="repo">rejuve-bio/AI-Assistant</p>
-            <p>Backend for an LLM assistant that queries the biomedical graph, with schema validation, authentication and rate limiting.</p>
+            <p>LLM assistant that answers questions over the graph.</p>
           </li>
           <li>
             <a class="proj" href="https://github.com/BisRyy/Savannah">
@@ -266,7 +254,7 @@
               <svg class="i proj-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
             <p class="repo">BisRyy/Savannah</p>
-            <p>Team lead, 4 people. A career platform with an AI assistant for students in Africa. <a href="assets/a2sv-hackathon-certificate.jpg">Certificate</a>.</p>
+            <p>Team lead. Career platform for students in Africa. <a href="assets/a2sv-hackathon-certificate.jpg">Certificate</a></p>
           </li>
           <li>
             <a class="proj" href="https://github.com/dawit-melka/Django-HMIS-Final-Year-Project">
@@ -275,7 +263,7 @@
               <svg class="i proj-arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
             </a>
             <p class="repo">dawit-melka/Django-HMIS-Final-Year-Project</p>
-            <p>A full-stack hospital information system (Django) with records, scheduling, billing and role-based access.</p>
+            <p>Team lead (5 people). Full-stack Django system.</p>
           </li>
         </ul>
       </section>
@@ -287,7 +275,7 @@
           <li><a href="mailto:dawit@rejuve.bio">dawit@rejuve.bio</a></li>
           <li><a href="mailto:dawit.melka@singularitynet.io">dawit.melka@singularitynet.io</a></li>
         </ul>
-        <p class="fine">© 2026 Dawit Melka · Last updated December 2026 · <a href="cv.pdf">CV (PDF)</a></p>
+        <p class="fine">© 2026 Dawit Melka · Updated December 2026 · <a href="cv.pdf">CV (PDF)</a> · Report archive: <a href="https://doi.org/10.5281/zenodo.25371668">doi:10.5281/zenodo.25371668</a></p>
       </footer>
     </main>
   </div>
